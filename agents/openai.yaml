@@ -1,0 +1,4 @@
+interface:
+  display_name: "中国画图像导演"
+  short_description: "以亮白留白、大写意和局部工笔将照片转化为中国画"
+  default_prompt: "使用 $photo-to-chinese-painting 将这张照片转化为亮白底、留白充足的大写意中国画，只在主焦点局部使用工笔。"
